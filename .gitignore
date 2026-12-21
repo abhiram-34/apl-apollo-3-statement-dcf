@@ -1,0 +1,22 @@
+# --- Excel temporary lock files ---
+~$*.xlsx
+~$*.xlsm
+
+# --- Raw source documents (public; linked in README instead) ---
+data/raw/*.pdf
+
+# --- Python ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# --- Secrets ---
+.env
+
+# --- OS & editor clutter ---
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
